@@ -1,0 +1,30 @@
+session 1 : 
+
+ng serve 
+
+(nginx pour front)
+
+
+needed : docker pull nginx:latest  " pulli image " 
+
+
+1- docker run -p 80:8080 nginx:latest
+
+
+2- build image after set the Dockerfile + nginx.conf
+
+3- docker run -d  -p 8080:80  astonvilla:latest "create and run a container" 
+
+++ docker exec -it adbc5065391b bin/sh
+
+
+commande container + ping fonctionne : 
+
+- docker build -t astonvilla3:latest ( manuel with cmd ) 
+
+' recap session1 ' docker file howa kima pc virtuel ( lezm tconfigurih ) ++ ki na7iw ala docker nahkiw aal les images w containers ++ bensba nginx serveur web ++ dockercompose.yml : ykhadem les apps multiconteneur + nginx.conf configuration personalisé mithel tbadel f port eli theb alih 
+ lezm tkun sabeb node.js + angular + npm install 
+
+session 2 : 
+creation fichier dockerfile + generation du script ' artifact ' 
+file 2 : docker-composer.yaml
